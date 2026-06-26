@@ -1,0 +1,27 @@
+@use 'variables' as *;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: $font-main;
+}
+
+body {
+    background-color: $color-bg-body;
+}
+
+li {
+    list-style: none;
+}
+
+.container {
+    max-width: $container-max-width;
+    width: 100%;
+    margin: 0 auto;
+
+    // Media query do container que estava no fim do seu arquivo
+    @media screen and (max-width: $breakpoint-tablet) {
+        max-width: 80%;
+    }
+}
